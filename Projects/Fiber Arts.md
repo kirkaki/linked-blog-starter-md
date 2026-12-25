@@ -16,3 +16,6 @@ Plush D20
 
 Godzillaliter
 - crochet/amigurumi
+
+"Another darling wretch of the abyss" bleach shirt
+- bleach pen on black shirt
