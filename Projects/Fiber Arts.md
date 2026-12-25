@@ -18,6 +18,9 @@ Plush D20
 Godzillaliter
 - crochet/amigurumi
 
+"Another darling wretch of the abyss" shirt
+- bleach pen
+
 Carpenter Jeans
 - https://www.youtube.com/watch?v=K9EGNrOR4O4
 - https://roughcutpatterns.com/products/yard-carpenters-carpenter-trousers-sewing-pattern
